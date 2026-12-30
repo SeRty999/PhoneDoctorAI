@@ -2,6 +2,7 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <application android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="Phone Doctor AI" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".ScreenActivity" android:exported="false" />
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
